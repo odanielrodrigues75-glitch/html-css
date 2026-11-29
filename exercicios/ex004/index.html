@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <meta charset="UTF-8">
+    <title>Exemplo JavaScript</title>
+</head>
+
+<body>
+
+    <h1 id="titulo">ABA CARRINHO</h1>
+
+    <p id="mensagem">OLÁ, INSIRA A QUANTIDADE DESEJADA.</p>
+
+    <h2 id="numero">0</h2>
+
+    
+
+        <button onclick="confirmar()">
+        Confirmar
+    </button>
+
+
+    <button onclick="aumentar()">
+        Aumentar
+    </button>
+
+    <button onclick="diminuir()">
+        Diminuir
+    </button>
+
+
+    <button onclick="mudarFundo()">
+        Mudar Fundo
+    </button>
+
+   
+    <button onclick="mudarCor()">
+        Mudar Cor
+    
+
+
+    <script>
+
+        let valor = 0;
+
+     
+        function saudacao() {
+            alert("Olá! Você chamou uma função.");
+        }
+
+    
+        function confirmar() {
+            let resposta = confirm("Deseja continuar?");
+
+            if (resposta) {
+                alert("Você confirmou!");
+            } else {
+                alert("Operação cancelada!");
+            }
+        }
+
+
+        function aumentar() {
+            valor++;
+            document.getElementById("numero").textContent = valor;
+        }
+
+   
+        function diminuir() {
+            valor--;
+            document.getElementById("numero").textContent = valor;
+        }
+
+       
+        function mudarFundo() {
+            document.body.style.backgroundColor = "lightblue";
+        }
+
+
+        function mudarCor() {
+            document.getElementById("titulo").style.color = "red";
+        }
+
+
+        function alternar() {
+
+            let elemento = document.getElementById("mensagem");
+
+            if (elemento.style.display === "none") {
+                elemento.style.display = "block";
+            } else {
+                elemento.style.display = "none";
+            }
+        }
+
+    </script>
+
+</body>
+</html>

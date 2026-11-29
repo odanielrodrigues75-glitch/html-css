@@ -1,0 +1,419 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --verde: #3DDC84;
+    --verde-escuro: #20A864;
+    --fundo: #0B1110;
+    --fundo-card: #141D1A;
+    --texto: #F1F5F2;
+    --texto-secundario: #A5B3AA;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+    line-height: 1.7;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    width: 100%;
+    padding: 22px 9%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0B1110;
+    border-bottom: 1px solid #26332C;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--verde);
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: var(--texto-secundario);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: var(--verde);
+}
+
+/* INÍCIO */
+
+.inicio {
+    min-height: 580px;
+    padding: 80px 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background:
+        radial-gradient(circle at 80% 50%, #16452D 0%, transparent 35%);
+}
+
+.inicio-conteudo {
+    max-width: 600px;
+}
+
+.etiqueta,
+.subtitulo {
+    color: var(--verde);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.inicio h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.inicio h1 span {
+    color: var(--verde);
+}
+
+.inicio p {
+    color: var(--texto-secundario);
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+.botao {
+    display: inline-block;
+    padding: 13px 24px;
+    background-color: var(--verde);
+    color: #07140D;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: var(--verde-escuro);
+    transform: translateY(-3px);
+}
+
+/* ROBÔ FEITO COM CSS */
+
+.robo-area {
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.robo {
+    position: relative;
+    width: 180px;
+    height: 200px;
+}
+
+.cabeca-robo {
+    width: 150px;
+    height: 85px;
+    background-color: var(--verde);
+    border-radius: 90px 90px 15px 15px;
+    position: absolute;
+    top: 15px;
+    left: 15px;
+}
+
+.antena {
+    position: absolute;
+    width: 5px;
+    height: 35px;
+    background-color: var(--verde);
+    top: -12px;
+    border-radius: 5px;
+}
+
+.antena-esquerda {
+    left: 48px;
+    transform: rotate(-30deg);
+}
+
+.antena-direita {
+    right: 48px;
+    transform: rotate(30deg);
+}
+
+.olho {
+    position: absolute;
+    top: 38px;
+    width: 12px;
+    height: 12px;
+    background-color: #102018;
+    border-radius: 50%;
+}
+
+.olho-esquerdo {
+    left: 38px;
+}
+
+.olho-direito {
+    right: 38px;
+}
+
+.corpo-robo {
+    position: absolute;
+    top: 105px;
+    left: 15px;
+    width: 150px;
+    height: 75px;
+    background-color: var(--verde);
+    border-radius: 10px 10px 25px 25px;
+}
+
+.braco {
+    position: absolute;
+    top: 110px;
+    width: 23px;
+    height: 65px;
+    background-color: var(--verde);
+    border-radius: 20px;
+}
+
+.braco-esquerdo {
+    left: -15px;
+}
+
+.braco-direito {
+    right: -15px;
+}
+
+.perna {
+    position: absolute;
+    top: 170px;
+    width: 25px;
+    height: 45px;
+    background-color: var(--verde);
+    border-radius: 0 0 15px 15px;
+}
+
+.perna-esquerda {
+    left: 48px;
+}
+
+.perna-direita {
+    right: 48px;
+}
+
+/* SEÇÕES */
+
+.secao {
+    padding: 90px 12%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.secao h2 {
+    font-size: 35px;
+    margin: 12px 0 25px;
+}
+
+.secao p {
+    color: var(--texto-secundario);
+    margin-bottom: 18px;
+}
+
+.secao-alternativa {
+    max-width: 100%;
+    padding-left: 12%;
+    padding-right: 12%;
+    background-color: var(--fundo-card);
+}
+
+/* DESTAQUES */
+
+.destaque {
+    margin-top: 35px;
+    padding: 25px;
+    border-left: 4px solid var(--verde);
+    background-color: #1C2B23;
+    border-radius: 5px;
+}
+
+.destaque strong {
+    color: var(--verde);
+    font-size: 28px;
+}
+
+.destaque p {
+    margin: 5px 0 0;
+}
+
+.curiosidade {
+    margin-top: 30px;
+    padding: 25px;
+    border: 1px solid #355340;
+    border-radius: 8px;
+}
+
+.curiosidade h3 {
+    color: var(--verde);
+    margin-bottom: 10px;
+}
+
+/* VERSÕES */
+
+.versoes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.versao {
+    padding: 22px;
+    background-color: var(--fundo-card);
+    border: 1px solid #26332C;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.versao:hover {
+    transform: translateY(-5px);
+    border-color: var(--verde);
+}
+
+.versao span {
+    color: var(--verde);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.versao h3 {
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+.observacao {
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+/* FINAL */
+
+.final {
+    text-align: center;
+    padding: 90px 10%;
+    background: linear-gradient(120deg, #123D29, #0B1110);
+}
+
+.final h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.final p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: var(--texto-secundario);
+}
+
+/* RODAPÉ */
+
+footer {
+    padding: 25px;
+    text-align: center;
+    background-color: #080D0B;
+    color: var(--texto-secundario);
+    font-size: 12px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+
+    .cabecalho {
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .inicio {
+        flex-direction: column;
+        text-align: center;
+        padding: 70px 7%;
+    }
+
+    .inicio p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .robo-area {
+        margin-top: 20px;
+    }
+
+    .secao,
+    .secao-alternativa {
+        padding: 65px 7%;
+    }
+
+    .versoes {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+
+    .menu {
+        gap: 12px;
+    }
+
+    .menu a {
+        font-size: 12px;
+    }
+
+    .versoes {
+        grid-template-columns: 1fr;
+    }
+
+    .secao h2 {
+        font-size: 28px;
+    }
+
+    .final h2 {
+        font-size: 25px;
+    }
+}

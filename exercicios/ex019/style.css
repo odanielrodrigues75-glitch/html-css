@@ -1,0 +1,30 @@
+@charset "UTF-8";
+BODY{
+
+    background-color: rgba(205, 240, 195, 0.541);
+}
+H1{
+   color: rgb(0, 0, 0);
+}
+
+
+p{
+    color: rgb(0, 0, 0);
+}
+h1#principal{
+text-align: center;
+
+}
+
+.basico{color: rgb(11, 255, 3);}
+
+.intermediario{color: rgb(255, 145, 0);}
+
+.avancado{color: rgb(252, 0, 0);}
+/*
+tudo que em html=id em css vai ser=#
+e tudo que em html=class em css vai ser =.
+
+
+somente um id por página e vários class
+*/

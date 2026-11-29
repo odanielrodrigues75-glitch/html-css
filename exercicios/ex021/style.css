@@ -1,0 +1,78 @@
+@charset "UTF-8";
+
+
+body{background-color: #9AFFE9;
+}
+
+header{
+height: 200;
+display: block;
+padding: auto;
+text-align: center;
+width: 50;
+border-style: solid;
+border-width: 7px;
+margin:80px;
+margin-bottom: 0px;
+border-color: #5A8078;
+box-shadow: 5px 5px 5px black;
+background-color: aliceblue;
+margin-bottom:40px;
+
+}
+.textodireita{
+display: inline-block ;
+width: 500px;
+ margin:70px ;
+ 
+  border-width: 5px;border-color: #5A8078;border-style: solid;
+  background-color: aliceblue;
+  box-shadow: 5px 5px 5px black;
+}
+.textoesquerda{
+display: inline-block ;width: 500px;
+   margin:70px ;
+   border-width: 5px;border-color: #5A8078;border-style: solid;
+    background-color: aliceblue;
+    box-shadow: 5px 5px 5px black;
+}
+footer{
+
+background-color: black;
+text-align: center;
+color: aliceblue;
+margin:0px;
+border:0px;
+padding:0px;
+}
+
+div{
+  
+    display:inline;
+
+padding: 10px;
+border-style: solid;
+border-color: rgb(0, 174, 255);
+width: 90px;
+margin:50px;
+text-align:center;
+background-color: rgb(0, 174, 255);
+box-shadow: 5px 5px 5px black;
+border-radius:40px;
+}
+div:hover{background-color: darkorange;}
+
+div.caixa3{
+  display:inline;
+   
+padding: 10px;
+border-style: solid;
+border-color: rgb(0, 174, 255);
+width: 90px;
+
+margin:50px;
+text-align:center;
+background-color: rgb(0, 174, 255);
+box-shadow: 5px 5px 5px black;
+border-radius:40px;
+}

@@ -1,0 +1,24 @@
+@charset "UTF-8";
+
+
+    body {
+        background-color: #000000;
+        font-family: Arial, sans-serif;
+        color: #333;
+        padding: 20px;
+    }
+    h1 {
+        
+        color: blue;
+    }
+    h2 {
+    
+        color: aqua;
+    }
+    p {
+     
+        color: pink;
+    }
+    a{
+       color: yellow;
+    }

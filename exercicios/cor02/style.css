@@ -1,0 +1,58 @@
+@charset "UTF-8";
+
+*{font-famyly: Arial, Helvetica, sans-serif;
+  /*  height: 100%;*/
+}
+body{
+    background: linear-gradient(to right, #EDBBAD,  #ADEEC5);
+    height: 100%;
+}
+
+main{
+background-color:white;
+padding: 20px;
+border-radius: 20px;
+box-shadow: 5px 5px 15px #886d66b6;
+width: 50%;
+margin:auto;
+ 
+
+
+font:Copperplate, Papyrus, fantasy, 900,14px,Copperplate, Papyrus, fantasy;
+      
+ 
+        /*
+        medidas absolutas:
+        cm,mm,polegada,px,pt,pc
+        
+        medidas relativas:
+        em,ex,rem,vw,vh,%
+
+
+    medidas oficiais:px,em
+    */
+/*
+shorthand font
+-font: font-style, font-weight font-size, font-family;
+*/
+  
+
+}
+
+h1{
+    color:#e22d7e;
+   text-shadow:5px 5px 5px #8f697a4b;
+
+
+
+}
+h2{
+    color:#dd4e8e;
+
+}
+
+p{
+text-align: justify;
+color:#d14e89;
+
+}
