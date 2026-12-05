@@ -43,6 +43,7 @@ div.semfundo1{
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
+    background-position: right;
     padding: 70px;
     padding-left: 30px;
 }
@@ -52,6 +53,7 @@ div.semfundo2{
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
+    
     padding: 70px;
     padding-left: 30px;
 }
