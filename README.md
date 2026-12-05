@@ -25,3 +25,6 @@ estou aprendendo a criar sites e agora vou gerenciar meus reporitórios!
 <a href="https://odanielrodrigues75-glitch.github.io/html-css/exercicios/ex 009/index.html">exercicio 9</a>
 
 <a href="https://odanielrodrigues75-glitch.github.io/html-css/exercicios/ex 010/index.html">exercicio 10</a>
+
+
+<a href="https://odanielrodrigues75-glitch.github.io/html-css/exercicios/projeto-cordel/index.html">cordel</a>
