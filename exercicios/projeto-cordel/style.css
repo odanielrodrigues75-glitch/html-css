@@ -10,16 +10,12 @@
     --fonte3: 'Sriracha', cursive;
 }
 
-
 body {
     font-family: var(--fonte1);
     margin: 0;
     padding: 0;
-    
-
-
-   
 }
+
 header {
     background-color: #000000;
     padding: 20px;
@@ -27,16 +23,18 @@ header {
     color: white;
     margin:0px;
 }
-div{padding:30px;
+
+div{
+    padding:30px;
 }
 
-
-p{font-family: var(--fonte3);
+p{
+    font-family: var(--fonte3);
     font-size: 3.5vw;
     text-align: justify;
     margin:0px;
-   
 }
+
 div.semfundo1{
     background-color: #00000000;
     background-image: url(https://professorguanabara.github.io/projeto-cordel/imagens/background001.jpg);
@@ -46,39 +44,45 @@ div.semfundo1{
     background-position: right;
     padding: 70px;
     padding-left: 30px;
+    box-shadow: 0px 0px 10px #000000;
 }
+
 div.semfundo2{
     background-color: #00000000;
     background-image: url(https://professorguanabara.github.io/projeto-cordel/imagens/background002.jpg);
     background-size: cover;
     background-repeat: no-repeat;
     background-attachment: fixed;
-    
     padding: 70px;
     padding-left: 30px;
+    box-shadow: 1px 1px 10px #000000;
 }
 
-footer{color:white;
-background-color: #000000;
-margin:0px;
-
-}
 a{
     color: white;
     text-decoration: none;
+    font-weight: bold;
 }
+
+a:hover{
+    text-decoration: underline;
+}
+
 p.diferente{
     font-family: var(--fonte1);
     font-size: 20px;
     text-align: center;
     margin:0px;
 }
+
 h1{
     font-family: var(--fonte2);
     font-size: 10vw;
     text-align: center;
     margin:50px;
+
 }
+
 p.fundo{
     font-family: var(--fonte3);
     font-size: 3.5vw;
@@ -87,4 +91,11 @@ p.fundo{
     color:white;
     background-color: #0000009a;
     max-width: 50%;
+}
+
+footer{
+    color:white;
+    background-color: #000000;
+    margin:0px;
+   padding: 5px;
 }
