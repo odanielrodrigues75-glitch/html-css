@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tabela</title>
+<style>
+    table, tr, td , th {
+        border: 1px solid black;
+        border-collapse: collapse;
+        padding: 10px;
+        background-color: #CEB37A;
+        
+    }
+    td.rodape{
+        background-color: #056C5C;
+        color: white;
+    }
+    th{
+        background-color: #056C5C;
+        color: white;
+    }
+    
+    body{background-color: #7A98CF;}
+
+    div {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+table {
+    width: 30%;
+    position: relative;
+}
+
+img {
+    width: 30%;
+    height: auto;
+}
+tbody > tr:nth-child(2n) td{
+background-color: aliceblue;
+}
+thead > tr >th{position: sticky;
+top: -1px;;
+background-color: #056C5C;
+
+}
+
+p {
+    width: 30%;
+    box-sizing: border-box;
+    margin: 0;
+    background-color: rgba(0, 0, 0, 0.596);
+    color: white;
+    padding: 15px;
+}
+
+   
+</style>
+</head>
+<body>
+    
+<!--anatomia de tabelas grandes
+table
+ head
+    tr,td,th
+ tbody
+    tr,td,th
+ tfoot
+    tr,td,th
+-->
+    <div>
+        
+        <table>
+        <tfoot>
+            <tr>
+                <td class="rodape">Rodapé 1</td>
+                <td class="rodape">Rodapé 2</td>
+                <td class="rodape">Rodapé 3</td>
+                <td class="rodape">Rodapé 4</td>
+            </tr>
+           </tfoot>
+        
+           <thead >
+            <tr>
+            <th scope="col">Coluna 1</th>
+            <th scope="col">Coluna 2</th>
+            <th scope="col">Coluna 3</th>
+            <th scope="col">Coluna 4</th>
+            </tr>
+           </thead>
+        
+           <tbody>
+            <tr>
+                <td scope="row">dado 1</td>
+                <td scope="row">dado 2</td>
+                <td scope="row">dado 3</td>
+                <td scope="row">dado 4</td>
+            </tr>
+            <tr>
+                <td scope="row">dado 5</td>
+                <td scope="row">dado 6</td>
+                <td scope="row">dado 7</td>
+                <td scope="row">dado 8</td>
+            </tr>
+            <tr>
+                <td scope="row">dado 9</td>
+                <td scope="row">dado 10</td>
+                <td scope="row">dado 11</td>
+                <td scope="row">dado 12</td>
+            </tr>
+            <tr>
+                <td scope="row">dado 13</td>
+                <td scope="row">dado 14</td>
+                <td scope="row">dado 15</td>
+                <td scope="row">dado 16</td>
+            </tr>
+            <tr>
+                <td scope="row">dado 17</td>
+                <td scope="row">dado 18</td>
+                <td scope="row">dado 19</td>
+                <td scope="row">dado 20</td>
+            </tr>
+            <tr>
+                <td scope="row">dado 21</td>
+                <td scope="row">dado 22</td>
+                <td scope="row">dado 23</td>
+                <td scope="row">dado 24</td>
+            </tr>
+            <tr>
+                <td scope="row">dado 25</td>
+                <td scope="row">dado 26</td>
+                <td scope="row">dado 27</td>
+                <td scope="row">dado 28</td>
+            </tr>
+            <tr>
+                <td scope="row">dado 29</td>
+                <td scope="row">dado 30</td>
+                <td scope="row">dado 31</td>
+                <td scope="row">dado 32</td>
+            </tr>
+              <tr>
+                <td scope="row">dado 31</td>
+                <td scope="row">dado 32</td>
+                <td scope="row">dado 33</td>
+                <td scope="row">dado 34</td>
+            </tr>
+            <tr>
+                <td scope="row">dado 35</td>
+                <td scope="row">dado 36</td>
+                <td scope="row">dado 37</td>
+                <td scope="row">dado 38</td>
+            </tr>
+            <tr>
+                <td scope="row">dado 39</td>
+                <td scope="row">dado 40</td>
+                <td scope="row">dado 41</td>
+                <td scope="row">dado 42</td>
+            </tr>
+            <tr>
+                <td scope="row">dado 43</td>
+                <td scope="row">dado 44</td>
+                <td scope="row">dado 45</td>
+                <td scope="row">dado 46</td>
+            </tr>
+            <tr>
+                <td scope="row">dado 47</td>
+                <td scope="row">dado 48</td>
+                <td scope="row">dado 49</td>
+                <td scope="row">dado 50</td>
+            </tr>
+            <tr>
+                <td scope="row">dado 51</td>
+                <td scope="row">dado 52</td>
+                <td scope="row">dado 53</td>
+                <td scope="row">dado 54</td>
+            </tr>
+           </tbody>
+        </table>
+        <img src="yevheniia-CiwyrEhwAWU-unsplash.jpg" alt="neve">    
+        <p>
+        lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh. Mauris ac mauris sed pede pellentesque fermentum. Maecenas adipiscing ante non diam sodales hendrerit.  lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh. Mauris ac mauris sed pede pellentesque fermentum. Maecenas adipiscing ante non diam sodales hendrerit.
+        </p>
+    </div>
