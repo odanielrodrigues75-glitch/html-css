@@ -1,0 +1,18 @@
+
+
+    body{
+        background-image: url(https://professorguanabara.github.io/projeto-social/imagens/fundo-madeira.jpg);
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+
+iframe{margin: auto;
+height: 600px;
+border-style: solid;
+border-color: black;
+display:block;
+
+
+}
