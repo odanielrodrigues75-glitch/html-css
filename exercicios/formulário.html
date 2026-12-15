@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulário</title>
+ 
+</head>
+<body>
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+             <h1>exemplo de formulario</h1>
+             <fieldset>
+                <legend>sexualidade</legend>
+             <label for="sexo">masculino</label>
+                <input type="radio" name="sexo" id="masc" required>
+                <label for="sexo">feminino</label>
+                <input type="radio" name="sexo" id="fem" required>
+
+             
+     </fieldset>
+     <fieldset>
+        <legend>dados pessoais</legend>
+        <form action="data.php">
+            <p>
+                <label for="nome">nome: </label>
+                <input type="text" required maxlength="100" placeholder="digite seu nome" minlength="2" name="nome" id="inome">
+            </p>
+            <p>
+                <label for="media">media: </label>
+                <input type="number" max="10" min="0" value="5" step="0.01" name="media" id="imedia" required>
+            </p>
+            <p>
+                <label for="periodo">periodo letivo: </label>
+                <input type="month" name="periodo" id="iperiodo" required>
+            </p>
+            <p>
+                <label for="prova">dia da prova: </label>
+                <input type="date" required name="prova" id="iprova">
+            </p>
+            <p>
+                <label for="telefone">telefone: </label>
+                <input type="tel" pattern="^\(\d{2}\)-\d{4,5}-\d{4}$" name="telefone" id="itelefone" required>
+            </p>
+            
+                 </fieldset>
+                 <input type="submit" value="enviar">
+        </form>
+</body>
+</html>
+
+<!--<h1><ins>exemplo de formulário</ins></h1>
+
+
+        <fieldset><legend>sexo</legend>
+            <label for="masc">masculino</label>
+        <input type="radio" required name="sexo" id="masc">
+        <label for="fem" >feminino</label>
+        <input type="radio" required name="sexo" id="fem">
+        </fieldset>
+     <fieldset><legend>dados pessoais</legend>
+         <form action="data.php" autocomplete="on" method="post">
+            <p><label for="nome">nome: </label><input type="text" name="nome" id="nome" autocomplete="name" required maxlength="50" minlength="2" size="30" placeholder="nome"></p>
+            <p>
+                <label for="med">média: </label><input type="number" name="med" id="imed" placeholder="média" size="10" max="10" min="0"
+                 step="0.01" required value="5">
+            </p>
+             <p><label for="periodo">periodo-letivo: </label><input type="month" name="periodo" id="iperiodo" required value="2020-10"></p>
+                <p>
+                    <label for="prova" >dia da prova: </label>
+                             <input type="date" required value="2020-10-20" name="prova" id="iprova">
+                </p>
+                <p><!--regular expression (RegEx)
+                    <label for="tel">telefone: </label>
+                    <input type="tel" name="tel" id="itel" pattern="^\(\d{2}\)-\d{4,5}-\d{4}$"
+                    placeholder="(xx)-xxxx-xxxx"
+                    >
+                </p></fieldset>
+
+                <p>
+                    <fieldset><legend>opções</legend>
+                    <label for="iest">estado</label>
+                    <select name="estado" id="iest">
+                        <optgroup label="nordeste">
+                        <option value="mg" selected>minas gerais</option>
+                        <option value="sp">são paulo</option>
+                        <option value="pb">pernambuco</option>
+                        </optgroup>
+                              </select>
+             
+                    </fieldset>
+             </p>
+
+
+            <input type="submit" value="enviar">
+            <input type="reset" value="resetar">
+             </form>
+            -->
